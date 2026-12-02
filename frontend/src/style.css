@@ -1,0 +1,11 @@
+:root{font-family:Inter,system-ui,Arial,sans-serif;color:#e8edf7;background:#0b1020;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}.shell{max-width:1200px;margin:auto;padding:42px 26px 28px}
+.top{display:flex;justify-content:space-between;gap:24px;align-items:center;margin-bottom:30px}
+.eyebrow{color:#83a6ff;font-size:11px;letter-spacing:2px;font-weight:800}.top h1{font-size:34px;margin:8px 0}.sub,.panel-head p{color:#8f9bb3;margin:0}
+.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.status{font-size:12px;color:#a8b4c9;margin-right:8px}.status.ok{color:#61d9a2}.status.offline{color:#ff8585}
+button{display:flex;align-items:center;gap:8px;border:1px solid #293653;border-radius:10px;padding:10px 14px;background:#151f35;color:#e8edf7;cursor:pointer}button:disabled{opacity:.5}.primary{background:#3768e8;border-color:#3768e8}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:18px}.stats article,.panel{background:#121a2d;border:1px solid #202c45;border-radius:16px;padding:20px}.stats span,.stats small{display:block;color:#93a0b7}.stats strong{display:block;font-size:27px;margin:10px 0 4px}
+.panel{margin:16px 0}.panel h2{font-size:18px;margin:0 0 6px}.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.panel-head svg{color:#83a6ff}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:left;padding:13px 12px;border-bottom:1px solid #26324a;font-size:13px}th{color:#8795ae;font-weight:600}td{color:#dbe3f2}.symbol{font-weight:800;color:#fff}.positive{color:#58d9a0}.negative{color:#ff8585}.positive svg,.negative svg{vertical-align:middle}
+.empty{color:#9ba8bd;padding:18px 0}.error{background:#421f2a;color:#ffb7c0;padding:14px;border-radius:10px;margin-bottom:16px}footer{color:#73819b;font-size:12px;margin:26px 0}code{color:#a9c1ff}
+@media(max-width:760px){.shell{padding:24px 14px}.top{display:block}.actions{margin-top:20px}.stats{grid-template-columns:1fr}.top h1{font-size:28px}}
